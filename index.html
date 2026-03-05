@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Portfolio | System Root</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="window-header">
+            <div class="dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+            </div>
+            <div class="window-title">user@portfolio: ~/home</div>
+        </header>
+
+        <main class="content">
+            <nav class="sidebar">
+                <ul>
+                    <li><a href="#about">// about_me</a></li>
+                    <li><a href="#contact">// contact</a></li> 
+                    <li><a href="#hobbies">// hobbies</a></li>
+                    <li><a href="#projects">// projects</a></li>
+                    <li><a href="#skills">// tech_stack</a></li>
+                    <li><a href="#experience">// experience</a></li>
+                    
+                </ul>
+            </nav>
+
+            <section class="main-view">
+                
+                <div id="about" class="about-section">
+                    <div class="profile-container">
+                        <img src="your-picture.jpeg" alt="Profile Sequence" class="profile-pic">
+                    </div>
+                    <div class="about-text">
+                        <h1><span class="pink-text">Hello World,</span> I'm Nafi</h1>
+                        <p class="typing"></p> 
+                    </div>
+                </div>
+<div id="contact" class="contact-section">
+                    <h2>Connection_Protocol // Contact</h2>
+                    
+                    <div class="contact-grid">
+                        <a href="mailto:nbiru@constructor.university" class="contact-card">
+                            <i class="fa-solid fa-envelope contact-icon"></i>
+                            <span>Email_Me</span>
+                        </a>
+
+                        <a href="https://linkedin.com/in/nafibabiru" target="_blank" class="contact-card">
+                            <i class="fa-brands fa-linkedin contact-icon"></i>
+                            <span>LinkedIn</span>
+                        </a>
+
+                        <a href="https://github.com/yourusername" target="_blank" class="contact-card">
+                            <i class="fa-brands fa-github contact-icon"></i>
+                            <span>GitHub</span>
+                        </a>
+
+                        <a href="Nafiba_Biru_Resume.pdf" download class="contact-card highlight-card">
+                            <i class="fa-solid fa-file-pdf contact-icon"></i>
+                            <span>Download_CV.pdf</span>
+                        </a>
+                    </div>
+                </div>
+                <div id="hobbies" class="hobbies-section">
+                    <h2>Personal_Config // Hobbies</h2>
+                    <ul class="hobby-list">
+                        
+                        <li class="hobby-item">
+                            <div class="hobby-text">
+                                <span class="pink-text">>></span> <b>Cinematography:</b> Binge-watching my favorite movies.
+                                <br><small style="color: #666;">[Click image stack to flip]</small>
+                            </div>
+                            <div class="hobby-carousel" onclick="cycleImages(this)">
+                                <img src="movie1.webp" alt="Movie 1" class="hobby-img">
+                                <img src="movie2.webp" alt="Movie 2" class="hobby-img">
+                                <img src="movie3.jpg" alt="Movie 3" class="hobby-img">
+                            </div>
+                        </li>
+
+                        <li class="hobby-item">
+                            <div class="hobby-text">
+                                <span class="pink-text">>></span> <b>Fiber_Arts:</b> Crocheting (building things offline!).
+                                <br><small style="color: #666;">[Click image stack to flip]</small>
+                            </div>
+                            <div class="hobby-carousel" onclick="cycleImages(this)">
+                                <img src="crochet1.jpg" alt="Crochet 1" class="hobby-img">
+                                <img src="crochet2.jpg" alt="Crochet 2" class="hobby-img">
+                                <img src="crochet3.jpg" alt="Crochet 3" class="hobby-img">
+                            </div>
+                        </li>
+
+                        <li class="hobby-item">
+                            <div class="hobby-text">
+                                <span class="pink-text">>></span> <b>Downtime:</b> Reading a good book by the sunset.
+                                <br><small style="color: #666;">[Click image stack to flip]</small>
+                            </div>
+                            <div class="hobby-carousel" onclick="cycleImages(this)">
+                                <img src="book1.jpg" alt="Book 1" class="hobby-img">
+                                <img src="book2.jpg" alt="Book 2" class="hobby-img">
+                                <img src="book3.jpg" alt="Book 3" class="hobby-img">
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div id="projects">
+                    <h2>Selected_Projects</h2>
+                    <div class="project-grid">
+                        <div class="project-card" onclick="openModal('project1')">
+                            <h3>Project_01</h3>
+                            <p>Click for details...</p>
+                        </div>
+                        <div class="project-card" onclick="openModal('project2')">
+                            <h3>Project_02</h3>
+                            <p>Click for details...</p>
+                        </div>
+                    </div>
+                </div> 
+
+                <div id="skills" class="skills-section">
+                    <h2>Tech_Stack & Skills</h2>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h3>// Languages</h3>
+                            <div class="skill-tags-container">
+                                <span class="glow-tag">JavaScript</span>
+                                <span class="glow-tag">Python</span>
+                                <span class="glow-tag">HTML/CSS</span>
+                                <span class="glow-tag">Lean</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3>// Frameworks & Tools</h3>
+                            <div class="skill-tags-container">
+                                <span class="glow-tag">React</span>
+                                <span class="glow-tag">Node.js</span>
+                                <span class="glow-tag">Git/GitHub</span>
+                                <span class="glow-tag">Linux Terminal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="experience" class="experience-section">
+                    <h2>System_Logs // Experience</h2>
+                    
+                    <div class="timeline">
+                        
+                        <div class="timeline-item">
+                            <img src="aaa.png" alt="Airbus Logo" class="company-logo">
+                            <div class="timeline-content">
+                                <h3>Working Student - DOFB Digital for Site Operations</h3>
+                                <p class="company-name">@ Airbus</p>
+                                <span class="timeline-date">[ May 2025 - Present ]</span>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <img src="constructor.jpg" alt="Constructor Logo" class="company-logo">
+                            <div class="timeline-content">
+                                <h3>Student Assistant - Career Fair & Employer Relations</h3>
+                                <p class="company-name">@ Constructor Career Days</p>
+                                <span class="timeline-date">[ May 2025 - Present ]</span>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <img src="constructor.jpg" alt="Constructor Logo" class="company-logo">
+                            <div class="timeline-content">
+                                <h3>Teaching Assistant - Algorithms & Data Structures</h3>
+                                <p class="company-name">@ Constructor University</p>
+                                <span class="timeline-date">[ Feb 2025 - Jun 2025 ]</span>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <img src="yes.png" alt="YES Logo" class="company-logo">
+                            <div class="timeline-content">
+                                <h3>Participant Manager</h3>
+                                <p class="company-name">@ Young Entrepreneur Summit</p>
+                                <span class="timeline-date">[ Oct 2024 - April 2025 ]</span>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <img src="myswooop.png" alt="mySWOOOP Logo" class="company-logo">
+                            <div class="timeline-content">
+                                <h3>Quality Assurance Working Student</h3>
+                                <p class="company-name">@ mySWOOOP</p>
+                                <span class="timeline-date">[ Jun 2024 - Feb 2025 ]</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                
+
+            </section>
+        </main>
+    </div> 
+
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
